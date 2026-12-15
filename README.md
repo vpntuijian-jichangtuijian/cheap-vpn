@@ -1,7 +1,7 @@
 ﻿# 🚀 Cheap VPN & Airport Recommendation 2026-2027: Best Budget Scientific Surfing under $1.5/mo (2026-2027 便宜机场推荐与低价科学上网梯子指南)
 
 [![Update: 2026-2027](https://img.shields.io/badge/Update-2026--11--02brightgreen)](https://github.com/vpntuijian-jichangtuijian/cheap-vpn)
-[![Free Trial](https://img.shields.io/badge/Free%20Trial-%E5%85%8D%E8%B4%B9%E8%AF%95%E7%94%A8-blue)](https://cloud.yuncataff.top/aff/github-com/vpntuijian-jichangtuijian/cheap-vpn/#/register?code=IJOjygWb)
+[![Free Trial](https://img.shields.io/badge/Free%20Trial-%E5%85%8D%E8%B4%B9%E8%AF%95%E7%94%A8-blue)](https://cloud.yuncat.net/#/register?code=IJOjygWb)
 [![License: MIT](https://img.shields.io/badge/License-MIT-orange.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -23,7 +23,7 @@
 
 ### 🥇 云猫 (Yuncat) - 极速抗封 · 晚高峰不限速
 
-- 🌐 **官网直达**：[👉 点击立即开通免费试用通道](https://cloud.yuncataff.top/aff/github-com/vpntuijian-jichangtuijian/cheap-vpn/#/register?code=IJOjygWb)
+- 🌐 **官网直达**：[👉 点击立即开通免费试用通道](https://cloud.yuncat.net/#/register?code=IJOjygWb)
 - 💎 **独家核心优势**：
   - **✅ 首批官方准入**：支持 0 成本免费试用，好用再买，绝不踩坑；
   - **🚀 高速多线中转**：智能 BGP 隧道加速，晚高峰 4K 视频秒开；
@@ -36,12 +36,12 @@
 
 | 品牌名称 | 核心线路特色 | 月付起步价 | 免费试用政策 | 适用人群定位 | 官网直达入口 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **云猫 (Yuncat)** | BGP中转专线 / 全解锁 | **超低月付** | **✅ 免费试用** | 全能主力 / AI办公 / 4K | [👉 立即进入](https://cloud.yuncataff.top/aff/github-com/vpntuijian-jichangtuijian/cheap-vpn/#/register?code=IJOjygWb) |
-| **牛逼机场** | 中转+直连 / 节点超多 | ¥6.9 / 1000G | ❌ | 下载狂人 / 大流量党 | [👉 立即进入](https://cloud.yuncataff.top/aff/github-com/vpntuijian-jichangtuijian/cheap-vpn/#/register?code=IJOjygWb) |
-| **NanoCloud** | 直连老牌 / 超长运行 | ¥1.0 / 100G | **✅ 送 50G 流量** | 极致低预算 / 备用应急 | [👉 立即进入](https://cloud.yuncataff.top/aff/github-com/vpntuijian-jichangtuijian/cheap-vpn/#/register?code=IJOjygWb) |
-| **淘气兔** | IEPL专线 / 稳定性佳 | ¥7.8 / 100G | 每日签到领流量 | 移动/联通性价比首选 | [👉 立即进入](https://cloud.yuncataff.top/aff/github-com/vpntuijian-jichangtuijian/cheap-vpn/#/register?code=IJOjygWb) |
-| **动力港** | 广移中转 / 1X全倍率 | ¥8.0 / 100G | ❌ | 高峰期追求低延迟 | [👉 立即进入](https://cloud.yuncataff.top/aff/github-com/vpntuijian-jichangtuijian/cheap-vpn/#/register?code=IJOjygWb) |
-| **五毛机场** | 直连超低价 | ¥3.0 / 500G | ❌ | 便宜大碗 / 爬虫挂机 | [👉 立即进入](https://cloud.yuncataff.top/aff/github-com/vpntuijian-jichangtuijian/cheap-vpn/#/register?code=IJOjygWb) |
+| **云猫 (Yuncat)** | BGP中转专线 / 全解锁 | **超低月付** | **✅ 免费试用** | 全能主力 / AI办公 / 4K | [👉 立即进入](https://cloud.yuncat.net/#/register?code=IJOjygWb) |
+| **牛逼机场** | 中转+直连 / 节点超多 | ¥6.9 / 1000G | ❌ | 下载狂人 / 大流量党 | [👉 立即进入](https://cloud.yuncat.net/#/register?code=IJOjygWb) |
+| **NanoCloud** | 直连老牌 / 超长运行 | ¥1.0 / 100G | **✅ 送 50G 流量** | 极致低预算 / 备用应急 | [👉 立即进入](https://cloud.yuncat.net/#/register?code=IJOjygWb) |
+| **淘气兔** | IEPL专线 / 稳定性佳 | ¥7.8 / 100G | 每日签到领流量 | 移动/联通性价比首选 | [👉 立即进入](https://cloud.yuncat.net/#/register?code=IJOjygWb) |
+| **动力港** | 广移中转 / 1X全倍率 | ¥8.0 / 100G | ❌ | 高峰期追求低延迟 | [👉 立即进入](https://cloud.yuncat.net/#/register?code=IJOjygWb) |
+| **五毛机场** | 直连超低价 | ¥3.0 / 500G | ❌ | 便宜大碗 / 爬虫挂机 | [👉 立即进入](https://cloud.yuncat.net/#/register?code=IJOjygWb) |
 
 ---
 
